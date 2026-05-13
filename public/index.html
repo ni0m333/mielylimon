@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Stock - Inicio</title>
+    <!-- Incluir Tailwind CSS CDN (CORREGIDO) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración personalizada de Tailwind (opcional, usa la fuente Inter por defecto) -->
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                'primary-blue': '#1e40af', // Blue-700
+                'secondary-indigo': '#4f46e5', // Indigo-600
+              }
+            }
+          }
+        }
+    </script>
+    <!-- Enlace a los estilos CSS base -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    
+    <style>
+        /* Estilo para centrar el contenido en el viewport */
+        .full-screen-center {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f3f4f6; /* Fondo gris claro */
+        }
+    </style>
+</head>
+<body>
+    <!-- Contenedor Principal: Centrado vertical y horizontal -->
+    <div class="full-screen-center">
+        <!-- Tarjeta de Contenido Profesional -->
+        <div class="bg-white p-8 md:p-12 w-full max-w-lg shadow-2xl rounded-2xl transition duration-500 hover:shadow-primary-blue/30">
+            
+            <!-- Encabezado y Logo Ficticio -->
+            <div class="text-center mb-10">
+                <!-- Icono Ficticio -->
+                <svg class="w-12 h-12 mx-auto text-primary-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7h16M4 7l-2 4m2-4l2 4m14-4l-2 4m2-4v10c0 2.21-3.582 4-8 4s-8-1.79-8-4V7M4 7h16M4 7l-2 4m2-4l2 4m14-4l-2 4"></path></svg>
+                
+                <!-- Título Principal -->
+                <h1 class="text-3xl font-extrabold text-gray-800 mt-4 tracking-tight">
+                    Sistema de Gestión de Stock
+                </h1>
+                <p class="text-gray-500 mt-2">Plataforma de Inventario Empresarial</p>
+            </div>
+
+            <!-- Botón de Ingreso (Asegura la navegación al login.html) -->
+            <a href="login.html" class="block">
+                <button 
+                    class="w-full py-4 text-lg font-semibold text-white bg-secondary-indigo rounded-xl shadow-lg hover:bg-primary-blue transition duration-300 transform hover:scale-[1.02] active:scale-100 focus:outline-none focus:ring-4 focus:ring-secondary-indigo/50"
+                >
+                    Ingresar
+                </button>
+            </a>
+            
+        </div>
+    </div>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+/* * assets/css/styles.css
+ * Estilos complementarios para el proyecto.
+ * Tailwind CSS es la librería principal, por lo que este archivo se mantiene al mínimo.
+ */
+
+/* Aplicar una fuente base profesional si es necesario (Tailwind por defecto usa Inter) */
+/* body { font-family: 'Inter', sans-serif; } */
+
+/* Estilos de enfoque muy sutiles para accesibilidad */
+:focus {
+    outline: 2px solid theme('colors.blue.500');
+    outline-offset: 2px;
+}
